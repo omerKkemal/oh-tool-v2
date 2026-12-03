@@ -6,6 +6,12 @@
 
 ---
 
+## Demo
+
+[![Watch the SpecterPanel demo](https://img.youtube.com/vi/Px4wfwPmrHI/maxresdefault.jpg)](https://youtu.be/Px4wfwPmrHI)
+
+---
+
 ## Behold. My Masterpiece.
 
 I spent countless sleepless nights crafting this beautiful disaster.  

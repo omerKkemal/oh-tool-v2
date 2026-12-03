@@ -36,22 +36,19 @@
 
 ## Demo (Allegedly)
 
-[![Watch the SpecterPanel demo](https://img.youtube.com/vi/Px4wfwPmrHI/maxresdefault.jpg)](https://youtu.be/Px4wfwPmrHI)
+[![Watch the SpecterPanel demo](https://img.youtube.com/vi/Px4wfwPmrHI/hqdefault.jpg)](https://youtu.be/Px4wfwPmrHI?si=2qzwqD-EfUstqI28)
 
-> **Yes. That's a video thumbnail. Yes. It's supposed to be clickable. No. I don't know why it's not working for you.**
+> **Yes. That is a thumbnail. Yes. You are supposed to click it. No. It will not play inside this README. GitHub made sure of that.**
+>
+> GitHub has a strict "no fun allowed" policy when it comes to iframes and video tags. I tried. I pasted the `<iframe>`. I waited. I refreshed. I cried a little. GitHub looked at my iframe and said "no." So now you get a picture. A very nice picture. A picture you can click. Like a caveman discovering fire. Or a hyperlink. Same energy.
+>
+> **If the thumbnail doesn't load:** Congratulations. You have discovered Bug #1. There will be more. The YouTube thumbnail service is a fickle beast. It may be having a bad day. Or I uploaded the video wrong. Or the universe is punishing me for the 47 cups of coffee. All three are equally likely.
+>
+> **If the thumbnail loads but clicking it does nothing:** You have discovered Bug #2. Perhaps the video is private. Perhaps the video is unlisted. Perhaps the video never existed and this entire README is a shared hallucination. I am not a video editor. I am a person who writes code and regrets. Please lower your expectations accordingly.
+>
+> **If the video actually plays on YouTube:** Please let me know. I have not personally verified this. I have been too afraid to click. The suspense is part of the experience.
 
-Look at that beautiful thumbnail. That perfect, handcrafted 1280x720 pixel preview of what SpecterPanel *could* look like in motion. It's almost like the video is playing in your imagination. Which, honestly, might be more impressive than the actual video.
-
-**If the video doesn't play:** Congratulations, you've experienced the first bug. There will be more. Consider this a warm-up. The video player is just preparing you for the emotional rollercoaster that is this entire project.
-
-**If the video does play:** Please let me know how. I've been trying to figure it out for three days. I think YouTube changed something. Or my README is haunted. One of those two.
-
-**If the video plays but it's the wrong video:** That's also possible. I uploaded it at 3 AM after my 40th cup of coffee. It might be a cat video. It might be a tutorial on how to knit. It might be my actual C2 panel. The suspense is killing me too.
-
-> *"The demo video is unlisted. Or private. Or possibly doesn't exist. It's a mystery. Like my sleep schedule. Or why I thought this was a good idea."*
-
-**Pro tip:** If the video doesn't work, just look at the screenshots below. They're static. They don't load. They don't play. They just... sit there. Menacingly. Like everything else in this project.
-
+**Pro tip:** If you want to see the UI without the emotional rollercoaster of hoping a video loads, just scroll down. There are screenshots. They are static. They do not break. They are the only reliable thing in this entire project. Treasure them.
 ---
 
 ## Behold. My Masterpiece.

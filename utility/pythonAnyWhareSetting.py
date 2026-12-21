@@ -106,7 +106,7 @@ class Setting:
 
         # ------------------ AI ------------------ #
         self.OPENROUTER_API_URL_MODELS_LIST = "https://openrouter.ai/api/v1/models"
-        self.API_KEY_AI = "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"
+        self.API_KEY_AI = os.getenv("OPENROUTER_API_KEY")
 
         # ------------------ INSTRUCTIONS ------------------ #
         self.INSTRACTION = ['connectToWeb', 'connectBySocket', 'BotNet', 'codeInjection']

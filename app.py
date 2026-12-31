@@ -51,6 +51,15 @@ app.register_blueprint(api)
 app.register_blueprint(public)
 app.register_blueprint(event)
 
+@app.after_request
+def allow_iframe(response):
+    response.headers.pop("X-Frame-Options", None)
+    # List the exact parent origin(s) that will embed this iframe:
+    response.headers["Content-Security-Policy"] = (
+        "frame-ancestors 'self' https://omerk.pythonanywhere.com/ http://localhost:5000"
+    )
+    return response
+
 # ui = FlaskUI(app=app, server="flask")
 
 
